@@ -1,0 +1,101 @@
+using System;
+
+public class Program
+{
+    static void Main (string [] arg)
+    {
+        Console.WriteLine("Quel est ton nom? \n");
+        string name = Console.ReadLine();
+        Console.WriteLine($"Bonjour, {name} ! \nTu veux connaitre ton avenir ? \n \nPose moi une question a laquel on peut repondre par oui ou non, et je te le révélerai. \n ");
+       
+        Random ale = new Random();
+        int number = ale.Next(1, 27);
+       
+        string question = Console.ReadLine();
+       
+        Console.WriteLine(" ");
+       
+        switch(number)
+        {
+            case 1:
+                Console.WriteLine ("Assuremment !");              
+                 break;
+            case 2:
+                Console.WriteLine("T’es chance sont de 90% ! 90 % non.");
+                break;
+            case 3:
+                Console.WriteLine("Aucune idée, mais un pigeon te chiera dessus demain.");
+                break;
+            case 4:
+                Console.WriteLine("Bof bof... 50/50 quoi.");
+                break;
+            case 5:
+                Console.WriteLine("T’as de la chance ! C’est un grand non pour ta question !");
+                break;
+            case 6:
+                Console.WriteLine("Bah tu sais... de toute façon ça change rien.");
+                break;
+            case 7:
+                Console.WriteLine("Je ne te le conseille pas !");
+                break;
+            case 8:
+                Console.WriteLine("C’est pas important. ");
+                break;
+            case 9:
+                Console.WriteLine("Flemme de répondre.");
+                break;
+            case 10:
+                Console.WriteLine("Mais quel question débile !");
+                break;
+            case 11:
+                Console.WriteLine("Bien que que oui !");
+                break;
+            case 12:
+                Console.WriteLine("Je connais la réponse, mais je ne suis pas payée assez cher pour te la donner.");
+                break;
+            case 13:
+                Console.WriteLine("Marre de ces humain et de leur question débil. Je vais partir a le retraite moi.");
+                break;
+            case 14 :
+                Console.WriteLine("Laisse moi, je dort !");
+                break;
+            case 15:
+                Console.WriteLine("Oui ! Ah bah non enfaite");
+                break;
+            case 16:
+                Console.WriteLine("Pour qui te prend tu, simple humain, a demander conseille a l’être stellaire que je suis ?!");
+                break;
+            case 17:
+                Console.WriteLine("Euh... Peut être bien que oui peut être bien que non.");
+                break;
+            case 18:
+                Console.WriteLine("Ça depend combien tu payes.");
+                break;
+            case 19:
+                Console.WriteLine("T’es vraiment désespéré au point de demander ton avenir à une boule magique ?");
+                break;
+            case 20:
+                Console.WriteLine("Non... Toi ?? tu crois vraiment que je vais te dire ton avenir après ce que tu m’a fait petite m*rde ?");
+                break;
+            case 21:
+                Console.WriteLine("Pour un autre oui, pour toi non.");
+                break;
+            case 22:
+                Console.WriteLine("Oh ! Attent ! Demain tu vas gagner au loto !! Nan je rigole mdr.");
+                break;
+            case 23:
+                Console.WriteLine("C’est ma pause déjeuné. Farme là.");
+                break;
+            case 24:
+                Console.WriteLine("Je sais pas. J’ai quoi en échange ? Tu croyais pas que c’était gratuit quand même ?");
+                break;
+            case 25:
+                Console.WriteLine("...oui. Mais je te referai pas cette faveur, ok ?!");
+                break;
+            case 26:
+                Console.WriteLine("Non. Lol.");
+                break;
+        }
+       
+    }
+}
